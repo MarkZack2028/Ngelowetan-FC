@@ -243,6 +243,48 @@ const players = [
     number: 29,
     photo: "public/AssetSquad/Ranu.jpeg",
   },
+  {
+    id: "-",
+    name: "Anik",
+    position: "Belakang",
+    number: 18,
+    photo: "public/AssetSquad/Anik.jpg",
+  },
+  {
+    id: "-",
+    name: "Hendri",
+    position: "Tengah",
+    number: 0,
+    photo: "public/AssetSquad/Hendri.jpeg",
+  },
+  {
+    id: "-",
+    name: "Hendriq",
+    position: "Tengah",
+    number: 0,
+    photo: "public/AssetSquad/Hendriq.jpeg",
+  },
+  {
+    id: "-",
+    name: "Andik Tok",
+    position: "Tengah",
+    number: 21,
+    photo: "public/AssetSquad/Kebo.jpeg",
+  },
+  {
+    id: "-",
+    name: "Luqman",
+    position: "Tengah",
+    number: 0,
+    photo: "public/AssetSquad/Luqman.jpeg",
+  },
+  {
+    id: 27,
+    name: "Van",
+    position: "Tengah",
+    number: 27,
+    photo: "public/AssetSquad/Penjol.jpeg",
+  },
 ];
 
 // ── Warna badge per posisi ───────────────────────────────────────
